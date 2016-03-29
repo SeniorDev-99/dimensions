@@ -59,7 +59,7 @@ var dimensions = {
     this.receiveBrowserMessageClosure = this.receiveBrowserMessage.bind(this);
 
     chrome.tabs.insertCSS(this.tab.id, { file: 'tooltip.css' });
-    chrome.tabs.executeScript(this.tab.id, { file: 'tooltip.js' });
+    chrome.tabs.executeScript(this.tab.id, { file: 'tooltip.chrome.js' });
     chrome.browserAction.setIcon({ 
       tabId: this.tab.id,
       path: {
